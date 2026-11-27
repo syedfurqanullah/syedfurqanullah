@@ -1,82 +1,85 @@
+
 <h1 align="center">Hi, I'm Syed Furqan Ullah 👋</h1>
 
 <h3 align="center">
-Frontend Developer | UI/UX Focused | Building Modern Web Experiences.
+  Web Developer | UI/UX Focused | AI Enthusiast
 </h3>
 
 <p align="center">
-I'm a Frontend Developer focused on building modern, premium, responsive UI/UX designs
-and interactive web experiences using <b>React.js, Tailwind CSS, TypeScript, Next.js and API Integration and AI Assistant Development</b>.
+  I'm a Web Developer passionate about building modern, responsive, and user-friendly web experiences. I enjoy turning ideas into functional digital solutions with a focus on clean design, usability, and performance.
 </p>
 
 <p align="center">
-I enjoy turning ideas into clean, functional, and user-friendly websites — and I enjoy
-debugging, solving problems, and finding better solutions while working
-on real projects.
+  I work with modern web technologies and enjoy exploring AI-powered applications, integrating APIs, debugging, and solving problems through practical projects.
 </p>
 
 ---
 
 ### 🚀 Currently Learning
 
-Continuously learning new technologies, exploring modern web development practices, AI-assisted development, and improving my debugging and problem-solving skills.
+Continuously improving my web development skills, exploring modern technologies, and strengthening my problem-solving, debugging, and development practices.
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Frontend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,nextjs,tailwind,bootstrap" alt="Frontend Technologies" />
+</p>
+
+**Tools & Platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify" alt="Development Tools" />
+</p>
+
+---
+
+### 💡 Areas of Interest
+
+- Web Development & Responsive Design
+- UI/UX Design and User Experience
+- API Integration
+- AI-Powered Applications
+- Problem Solving & Debugging
 
 ---
 
 ### 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://syedfurqanullah.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-7DCFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio">
-</a>
-<a href="mailto:syedfurqanullahh@gmail.com">
-  <img src="https://img.shields.io/badge/Email-BB9AF7?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-<a href="https://www.linkedin.com/in/syedfurqanullah">
-  <img src="https://img.shields.io/badge/LinkedIn-7AA2F7?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-<a href="https://github.com/syedfurqanullah">
-  <img src="https://img.shields.io/badge/GitHub-24283B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-<!-- <a href="https://www.facebook.com/syed.furqanullahh">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-</a> -->
-<a href="https://x.com/syedfurqanullah">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
-
+  <a href="https://syedfurqanullah.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:syedfurqanullahh@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/syedfurqanullah">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/syedfurqanullah">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://x.com/syedfurqanullah">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-F7768E?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-7AA2F7?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Bootstrap-BB9AF7?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/JavaScript-E0AF68?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-7DCFFF?style=for-the-badge&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Next.js-24283B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=black" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Git-F7768E?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-24283B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Netlify-7DCFFF?style=for-the-badge&logo=netlify&logoColor=black" alt="Netlify">
-  <img src="https://img.shields.io/badge/Vercel-24283B?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://github-readme-stats.vercel.app/api?username=syedfurqanullah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=syedfurqanullah&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedfurqanullah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=syedfurqanullah&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-
-![](https://streak-stats.demolab.com/?user=syedfurqanullah&theme=tokyonight&hide_border=false)<br/>
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=syedfurqanullah&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=syedfurqanullah&color=7AA2F7&style=for-the-badge">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=syedfurqanullah&style=for-the-badge&color=0A66C2" alt="Profile Views" />
 </p>
