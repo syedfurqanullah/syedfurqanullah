@@ -49,6 +49,7 @@ Continuously improving my web development skills, exploring modern technologies,
 
 ### 🌐 Connect With Me
 
+
 <p align="center">
   <a href="https://syedfurqanullah.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
