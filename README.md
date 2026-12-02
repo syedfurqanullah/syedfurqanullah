@@ -77,8 +77,8 @@ Continuously improving my web development skills, exploring modern technologies,
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=syedfurqanullah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" /> -->
-  ![GitHub Stats](https://github-readme-stats.shion.dev/api?username=syedfurqanullah&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
+  <img src="https://github-readme-stats.vercel.app/api?username=syedfurqanullah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+
 
   <img src="https://streak-stats.demolab.com/?user=syedfurqanullah&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
