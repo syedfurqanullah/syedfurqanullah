@@ -89,8 +89,8 @@ Database
 ### 📊 GitHub Statistics
 
 <p align="center">
- <img
-    src="https://github-readme-stats.shion.dev/api?username=syedfurqanullah&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=syedfurqanullah&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
     height="165"
     alt="Syed Furqan GitHub Stats"
   />
