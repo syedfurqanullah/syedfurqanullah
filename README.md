@@ -89,11 +89,12 @@ Database
 ### 📊 GitHub Statistics
 
 <p align="center">
-&#x20;\<img
-&#x20;   src="[https://github-readme-stats.shion.dev/api?username=syedfurqanullah&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.shion.dev/api?username=syedfurqanullah\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)"
-&#x20;   height="165"
-&#x20;   alt="Syed Furqan GitHub Stats"
-&#x20; /> 
+ <img
+    src="https://github-readme-stats.shion.dev/api?username=syedfurqanullah&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+    height="165"
+    alt="Syed Furqan GitHub Stats"
+  />
+
 
   <img src="https://streak-stats.demolab.com/?user=syedfurqanullah&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
