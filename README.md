@@ -88,16 +88,20 @@ Database
 
 ### 📊 GitHub Statistics
 
+
 <p align="center">
-
-<img
-  src="https://github-stats-extended.vercel.app/api?username=syedfurqanullah&theme=tokyonight&hide_border=true&include_all_commits=true"
-  height="165"
-  alt="Syed Furqan GitHub Stats"
-/>
-
-  <img src="https://streak-stats.demolab.com/?user=syedfurqanullah&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=syedfurqanullah&theme=tokyonight&hide_border=true&include_all_commits=true"
+    height="165"
+    alt="Syed Furqan GitHub Stats"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=syedfurqanullah&theme=tokyonight&hide_border=true"
+    height="165"
+    alt="GitHub Streak"
+  />
 </p>
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedfurqanullah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
